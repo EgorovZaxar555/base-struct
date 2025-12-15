@@ -1,0 +1,7 @@
+# Настройки игры
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 600
+SNAKE_SPEED = 10
+FPS = 60
+BACKGROUND_COLOR = (0, 0, 0)
+WINDOW_TITLE = "Змейка"
